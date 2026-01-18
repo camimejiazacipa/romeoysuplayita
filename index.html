@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JOHO Dogs — Romeo y su Playita</title>
+
+  <!-- Tailwind CDN (requerido) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <meta name="description" content="JOHO Dogs transforma la relación humano–perro para llevar la situación de perros abandonados a cero. Nuestro primer lanzamiento: el libro Romeo y su Playita." />
+
+  <style>
+    /* Pequeños detalles visuales que Tailwind no cubre fácil */
+    .glass {
+      background: rgba(255,255,255,.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .shadow-soft { box-shadow: 0 18px 60px rgba(0,0,0,.18); }
+    .text-balance { text-wrap: balance; }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <!-- Topbar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-xl bg-white/10 grid place-items-center ring-1 ring-white/15">
+          <span class="text-lg">🐾</span>
+        </div>
+        <div class="leading-tight">
+          <p class="font-semibold tracking-wide">JOHO Dogs</p>
+          <p class="text-xs text-slate-300">Joy Of Helping Out</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-200">
+        <a class="hover:text-white" href="#libro">El libro</a>
+        <a class="hover:text-white" href="#metodo">Cómo lo logramos</a>
+        <a class="hover:text-white" href="#comunidad">Comunidad</a>
+        <a class="hover:text-white" href="#faq">FAQ</a>
+        <a class="inline-flex items-center justify-center rounded-xl bg-white text-slate-950 px-4 py-2 font-semibold hover:bg-slate-100 transition"
+           href="#contacto">Contactar</a>
+      </nav>
+
+      <a class="md:hidden inline-flex items-center justify-center rounded-xl bg-white text-slate-950 px-3 py-2 font-semibold"
+         href="#contacto">Contactar</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <!-- Background collage -->
+    <div class="absolute inset-0">
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-950/70 to-slate-950"></div>
+
+      <!-- images -->
+      <img src="IMG_6466.jpg" alt="JOHO Dogs" class="absolute -top-10 -left-10 h-[420px] w-[520px] object-cover opacity-45 blur-[1px] rotate-[-6deg] shadow-soft rounded-3xl" />
+      <img src="romo y su libro.JPG" alt="Romeo y su Playita" class="absolute top-28 right-6 h-[380px] w-[520px] object-cover opacity-55 rotate-[6deg] shadow-soft rounded-3xl hidden lg:block" />
+      <img src="dog station.JPG" alt="Dog Station" class="absolute bottom-[-40px] left-[40%] h-[340px] w-[520px] object-cover opacity-35 rotate-[-2deg] shadow-soft rounded-3xl hidden xl:block" />
+
+      <!-- Grain -->
+      <div class="absolute inset-0 opacity-[0.08]" style="background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22120%22 height=%22120%22 filter=%22url(%23n)%22 opacity=%220.65%22/%3E%3C/svg%3E');"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-6xl px-4 pt-14 pb-16 md:pt-20 md:pb-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/10 ring-1 ring-white/15 px-3 py-1 text-xs text-slate-200">
+            <span>🚀</span>
+            <span>Primer lanzamiento cultural</span>
+            <span class="opacity-70">— Romeo y su Playita</span>
+          </div>
+
+          <h1 class="mt-5 text-4xl md:text-6xl font-extrabold tracking-tight text-balance">
+            Cero perros abandonados.
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 via-cyan-300 to-indigo-300">
+              Transformando al ser humano.
+            </span>
+          </h1>
+
+          <p class="mt-5 text-lg md:text-xl text-slate-200 max-w-xl text-balance">
+            JOHO Dogs no solo rescata perros: rescata la relación humano–perro.
+            Empezamos con cultura, historias y herramientas reales — sin culpa, sin caos, sin “héroes”.
+          </p>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a href="#libro"
+               class="inline-flex items-center justify-center rounded-2xl bg-white text-slate-950 px-6 py-3 font-semibold hover:bg-slate-100 transition">
+              Ver el libro 📖
+            </a>
+            <a href="#contacto"
+               class="inline-flex items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/15 px-6 py-3 font-semibold hover:bg-white/15 transition">
+              Quiero apoyar / comprar 🐶
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-3 gap-3 max-w-xl">
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <p class="text-sm text-slate-300">Enfoque</p>
+              <p class="mt-1 font-semibold">Cambio cultural</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <p class="text-sm text-slate-300">Método</p>
+              <p class="mt-1 font-semibold">Comunidad + datos</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+              <p class="text-sm text-slate-300">Tono</p>
+              <p class="mt-1 font-semibold">Joy of helping out</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right card -->
+        <div class="lg:justify-self-end">
+          <div class="glass text-slate-900 rounded-3xl p-6 shadow-soft ring-1 ring-black/10 max-w-lg">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-slate-700">📌 Proyecto #1</p>
+                <h2 class="text-2xl font-extrabold tracking-tight">Ponerlos de moda</h2>
+                <p class="mt-2 text-slate-700">
+                  Historias reales que cambian percepción y convierten empatía en acción.
+                </p>
+              </div>
+              <span class="text-2xl">✨</span>
+            </div>
+
+            <div class="mt-5 grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl bg-white p-4 ring-1 ring-black/5">
+                <p class="text-sm text-slate-600">Primera pieza</p>
+                <p class="font-semibold">Libro “Romeo y su Playita”</p>
+              </div>
+              <div class="rounded-2xl bg-white p-4 ring-1 ring-black/5">
+                <p class="text-sm text-slate-600">Lo que sigue</p>
+                <p class="font-semibold">Rescue Ops (open source)</p>
+              </div>
+            </div>
+
+            <div class="mt-5 rounded-2xl bg-slate-950 text-slate-100 p-4">
+              <p class="text-sm text-slate-300">Idea fuerza</p>
+              <p class="mt-1 font-semibold text-balance">
+                “Ayudar no debería ser traumático. Si lo hacemos fácil, lo hacemos masivo.”
+              </p>
+            </div>
+
+            <p class="mt-5 text-xs text-slate-600">
+              Contacto: <a class="underline" href="mailto:johodogs@gmail.com">johodogs@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Libro -->
+  <section id="libro" class="bg-slate-950">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-balance">
+            “Romeo y su Playita” — el primer golpe cultural
+          </h2>
+          <p class="mt-4 text-slate-200 text-lg text-balance">
+            Este libro es más que un cuento: es una puerta de entrada a una nueva manera de ver
+            a los perros comunitarios y abandonados. Una historia real convertida en cultura para
+            que la gente deje de “verlos como paisaje” y empiece a tratarlos como lo que son: familia posible.
+          </p>
+
+          <ul class="mt-6 space-y-3 text-slate-200">
+            <li class="flex gap-3">
+              <span class="mt-1">✅</span>
+              <span><b>Educación sin culpa</b>: empatía práctica, no moralismo.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1">✅</span>
+              <span><b>Puente emocional</b>: ideal para familias, turistas y comunidad local.</span>
+            </li>
+            <li class="flex gap-3">
+              <span class="mt-1">✅</span>
+              <span><b>Disparador de acción</b>: dona, adopta, reporta, participa, apadrina.</span>
+            </li>
+          </ul>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto"
+               class="inline-flex items-center justify-center rounded-2xl bg-white text-slate-950 px-6 py-3 font-semibold hover:bg-slate-100 transition">
+              Quiero comprar / apoyar el libro 📚
+            </a>
+            <a href="#metodo"
+               class="inline-flex items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/15 px-6 py-3 font-semibold hover:bg-white/15 transition">
+              Ver el sistema completo 🧭
+            </a>
+          </div>
+        </div>
+
+        <div class="grid gap-4">
+          <div class="grid grid-cols-2 gap-4">
+            <img src="portada.jpg" alt="Portada Romeo y su Playita" class="rounded-3xl object-cover w-full h-[280px] ring-1 ring-white/10" />
+            <img src="libro senital.JPG" alt="Libro abierto" class="rounded-3xl object-cover w-full h-[280px] ring-1 ring-white/10" />
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <img src="andre y adrian.JPG" alt="Comunidad" class="rounded-3xl object-cover w-full h-[220px] ring-1 ring-white/10" />
+            <img src="ninos 2.JPG" alt="Niños y perros" class="rounded-3xl object-cover w-full h-[220px] ring-1 ring-white/10" />
+          </div>
+
+          <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-5">
+            <p class="text-sm text-slate-300">Úsalo como</p>
+            <div class="mt-2 grid sm:grid-cols-3 gap-3 text-sm">
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-3">Activación en colegios 🏫</div>
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-3">Lecturas en playa 🏝️</div>
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-3">Campañas con hoteles 🏨</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Propuesta de valor -->
+  <section class="bg-gradient-to-b from-slate-950 to-slate-900">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">
+          ¿Por qué esto es distinto?
+        </h2>
+        <p class="mt-4 text-slate-200 text-lg text-balance">
+          Muchas iniciativas atacan síntomas (comida, rescate, refugio). Nosotros atacamos la raíz:
+          <b>la percepción y la relación</b>. Cuando la cultura cambia, el abandono cae.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <p class="text-2xl">🧠</p>
+          <h3 class="mt-3 font-bold text-xl">Raíz cultural</h3>
+          <p class="mt-2 text-slate-200">Indiferencia, normalización del sufrimiento, miedo, ignorancia. Cambiamos eso sin culpar.</p>
+        </div>
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <p class="text-2xl">🫶</p>
+          <h3 class="mt-3 font-bold text-xl">Empatía → Acción</h3>
+          <p class="mt-2 text-slate-200">De “likes” a microacciones: reportar, apadrinar, voluntariado corto, adopción informada.</p>
+        </div>
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <p class="text-2xl">🧩</p>
+          <h3 class="mt-3 font-bold text-xl">Ecosistema</h3>
+          <p class="mt-2 text-slate-200">Cultura + educación + comunidad + operación + datos. No dependemos de una sola fundación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Método (cómo lo logramos) -->
+  <section id="metodo" class="bg-slate-900">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Cómo lo vamos a lograr</h2>
+          <p class="mt-4 text-slate-200 text-lg text-balance">
+            “Ponerlos de moda” es la puerta. Luego construimos el sistema para que ayudar sea simple y masivo:
+          </p>
+
+          <ol class="mt-7 space-y-4">
+            <li class="flex gap-4">
+              <div class="h-9 w-9 rounded-xl bg-white text-slate-950 grid place-items-center font-extrabold">1</div>
+              <div>
+                <p class="font-semibold">Cultura que engancha (Romeo)</p>
+                <p class="text-slate-200">Historias reales, contenido lindo y útil, sin culpa.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <div class="h-9 w-9 rounded-xl bg-white/10 ring-1 ring-white/15 grid place-items-center font-extrabold">2</div>
+              <div>
+                <p class="font-semibold">Campaña “Lo mínimo decente”</p>
+                <p class="text-slate-200">Normas simples para convivir y ayudar: agua, respeto, reportes, cero maltrato.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <div class="h-9 w-9 rounded-xl bg-white/10 ring-1 ring-white/15 grid place-items-center font-extrabold">3</div>
+              <div>
+                <p class="font-semibold">Rescue Ops (open source)</p>
+                <p class="text-slate-200">Mapa/Directorio de ayuda: rescatistas, fundaciones, vets, etólogos, abogados y recursos.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <div class="h-9 w-9 rounded-xl bg-white/10 ring-1 ring-white/15 grid place-items-center font-extrabold">4</div>
+              <div>
+                <p class="font-semibold">Comunidades locales</p>
+                <p class="text-slate-200">Grupos por ciudad/playa + embajadores (senior, expats, vecinos) + ritual mensual.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <p class="text-sm text-slate-300">La idea en una frase</p>
+              <p class="mt-1 text-xl font-extrabold text-balance">
+                Menos culpa. Más estructura. Más alegría de ayudar.
+              </p>
+            </div>
+            <span class="text-2xl">🌊</span>
+          </div>
+
+          <div class="mt-6 grid gap-4">
+            <img src="andre con niños en la playa.png" alt="Comunidad JOHO" class="rounded-3xl object-cover w-full h-[260px] ring-1 ring-white/10" />
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+                <p class="text-sm text-slate-300">Para quién</p>
+                <p class="mt-1 font-semibold">Gente buena que no sabe por dónde empezar</p>
+              </div>
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4">
+                <p class="text-sm text-slate-300">Para qué</p>
+                <p class="mt-1 font-semibold">Convertir empatía en acción simple</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="mt-6 text-sm text-slate-300">
+            Nota: en la siguiente fase, JOHO Dogs conecta este movimiento con Dog Stations y Vet Ally para cerrar el círculo.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Comunidad -->
+  <section id="comunidad" class="bg-slate-950">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Una comunidad que cuida (sin colapsar)</h2>
+          <p class="mt-4 text-slate-200 text-lg text-balance">
+            JOHO Dogs reúne perfiles distintos: rescatistas, vecinos, turistas, expats, pensionados y profesionales.
+            Todos pueden ayudar con “lo mínimo decente” y, si quieren, con más.
+          </p>
+        </div>
+        <a href="#contacto" class="inline-flex items-center justify-center rounded-2xl bg-white text-slate-950 px-6 py-3 font-semibold hover:bg-slate-100 transition">
+          Unirme / apoyar ahora 🤝
+        </a>
+      </div>
+
+      <div class="mt-10 grid lg:grid-cols-3 gap-5">
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-bold text-xl">🧓 Club JOHO (pensionados)</h3>
+          <p class="mt-2 text-slate-200">Gente con tiempo y corazón: embajadores culturales, voluntariado suave, acompañamiento.</p>
+        </div>
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-bold text-xl">🌍 Expat Dog Lovers</h3>
+          <p class="mt-2 text-slate-200">Kit para adoptar/ayudar viajando, comunidad y guías para actuar sin meter la pata.</p>
+        </div>
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-bold text-xl">🧑‍⚕️ Red de Aliados</h3>
+          <p class="mt-2 text-slate-200">Conexión con vets, etólogos, rescatistas y recursos. Menos caos, más coordinación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-slate-900">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Preguntas frecuentes</h2>
+
+      <div class="mt-10 grid lg:grid-cols-2 gap-5">
+        <details class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <summary class="cursor-pointer font-semibold text-lg">¿Esto es solo un libro?</summary>
+          <p class="mt-3 text-slate-200">
+            No. El libro es el primer lanzamiento para abrir corazón y conversación. Luego viene Rescue Ops (directorio/operación) y la comunidad para pasar a la acción.
+          </p>
+        </details>
+
+        <details class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <summary class="cursor-pointer font-semibold text-lg">¿Cómo ayudan sin caer en culpa o drama?</summary>
+          <p class="mt-3 text-slate-200">
+            Con mensajes simples (“lo mínimo decente”), microacciones y rutas claras. No moralizamos: acompañamos y ordenamos.
+          </p>
+        </details>
+
+        <details class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <summary class="cursor-pointer font-semibold text-lg">¿Qué puedo hacer hoy mismo?</summary>
+          <p class="mt-3 text-slate-200">
+            Apoya el libro, compártelo, únete a la comunidad y aprende “lo mínimo decente”: agua, respeto, reporte y cero maltrato.
+          </p>
+        </details>
+
+        <details class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <summary class="cursor-pointer font-semibold text-lg">¿Dónde opera JOHO Dogs?</summary>
+          <p class="mt-3 text-slate-200">
+            Nace desde el contexto de playa y ciudad, pero está diseñado para replicarse: barrios, parques, municipios y cualquier comunidad donde exista el problema.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="bg-slate-950">
+    <div class="mx-auto max-w-6xl px-4 py-16 md:py-20">
+      <div class="grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight">Hablemos ✉️</h2>
+          <p class="mt-4 text-slate-200 text-lg text-balance">
+            Si quieres comprar el libro, apoyar la causa, proponer alianzas (colegios, hoteles, alcaldías, marcas) o sumarte como embajador,
+            déjanos tus datos y te contactamos.
+          </p>
+
+          <div class="mt-6 rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+            <p class="text-slate-200"><b>Correo:</b> <a class="underline" href="mailto:johodogs@gmail.com">johodogs@gmail.com</a></p>
+            <p class="mt-2 text-slate-300 text-sm">
+              Nota: El formulario está listo para conectarse a tu endpoint. Cuando tengas la URL, la pegas en el código (te lo dejé marcado).
+            </p>
+          </div>
+
+          <div class="mt-6 grid grid-cols-2 gap-4">
+            <img src="andre con niños.JPG" alt="JOHO Dogs comunidad" class="rounded-3xl object-cover w-full h-[220px] ring-1 ring-white/10" />
+            <img src="IMG_6466.jpg" alt="Perros" class="rounded-3xl object-cover w-full h-[220px] ring-1 ring-white/10" />
+          </div>
+        </div>
+
+        <div class="rounded-3xl bg-white/5 ring-1 ring-white/10 p-6">
+          <h3 class="font-bold text-xl">Formulario de contacto</h3>
+          <p class="mt-2 text-slate-200 text-sm">Respuesta rápida. Sin spam. Prometido.</p>
+
+          <!--
+            IMPORTANTE:
+            Cuando te den el endpoint real, reemplaza CONTACT_ENDPOINT_URL abajo.
+          -->
+          <form id="contactForm" class="mt-6 space-y-4">
+            <div>
+              <label class="block text-sm text-slate-300 mb-1">Nombre</label>
+              <input name="name" required
+                class="w-full rounded-2xl bg-slate-950/60 ring-1 ring-white/10 px-4 py-3 text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+                placeholder="Tu nombre" />
+            </div>
+
+            <div>
+              <label class="block text-sm text-slate-300 mb-1">Email</label>
+              <input type="email" name="email" required
+                class="w-full rounded-2xl bg-slate-950/60 ring-1 ring-white/10 px-4 py-3 text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+                placeholder="tucorreo@ejemplo.com" />
+            </div>
+
+            <div>
+              <label class="block text-sm text-slate-300 mb-1">¿Qué te interesa?</label>
+              <select name="interest" required
+                class="w-full rounded-2xl bg-slate-950/60 ring-1 ring-white/10 px-4 py-3 text-slate-100 focus:outline-none focus:ring-2 focus:ring-cyan-300">
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Comprar el libro “Romeo y su Playita”</option>
+                <option>Donar / patrocinar impresión y activaciones</option>
+                <option>Alianza (colegio / hotel / marca / entidad)</option>
+                <option>Unirme como embajador / voluntario</option>
+                <option>Otro</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm text-slate-300 mb-1">Mensaje</label>
+              <textarea name="message" rows="4" required
+                class="w-full rounded-2xl bg-slate-950/60 ring-1 ring-white/10 px-4 py-3 text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-cyan-300"
+                placeholder="Cuéntanos en una frase qué quieres hacer…"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full rounded-2xl bg-white text-slate-950 px-6 py-3 font-semibold hover:bg-slate-100 transition">
+              Enviar 🐾
+            </button>
+
+            <p id="formStatus" class="text-sm text-slate-300"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-slate-950">
+    <div class="mx-auto max-w-6xl px-4 py-10 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">
+      <div>
+        <p class="font-semibold">JOHO Dogs</p>
+        <p class="text-sm text-slate-300">Joy Of Helping Out — “Spread love, one paw at a time.”</p>
+      </div>
+      <div class="text-sm text-slate-300">
+        Contacto: <a class="underline" href="mailto:johodogs@gmail.com">johodogs@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll (para CTA)
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // Form submit via fetch to endpoint
+    const CONTACT_ENDPOINT_URL = ""; // <-- PEGA AQUÍ TU ENDPOINT (ej: https://tu-endpoint.com/lead)
+    const form = document.getElementById("contactForm");
+    const statusEl = document.getElementById("formStatus");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      statusEl.textContent = "";
+
+      const data = Object.fromEntries(new FormData(form).entries());
+
+      // Si no hay endpoint, no rompemos la experiencia:
+      if (!CONTACT_ENDPOINT_URL) {
+        statusEl.textContent = "✅ Formulario listo. Falta pegar el endpoint en el código (CONTACT_ENDPOINT_URL). También puedes escribirnos a johodogs@gmail.com.";
+        statusEl.className = "text-sm text-amber-300";
+        return;
+      }
+
+      try {
+        statusEl.textContent = "Enviando…";
+        statusEl.className = "text-sm text-slate-300";
+
+        const res = await fetch(CONTACT_ENDPOINT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        });
+
+        if (!res.ok) throw new Error("Respuesta no OK");
+
+        statusEl.textContent = "✅ ¡Listo! Gracias. Te contactaremos pronto.";
+        statusEl.className = "text-sm text-emerald-300";
+        form.reset();
+      } catch (err) {
+        statusEl.textContent = "⚠️ No se pudo enviar por ahora. Escríbenos a johodogs@gmail.com.";
+        statusEl.className = "text-sm text-red-300";
+      }
+    });
+  </script>
+</body>
+</html>
